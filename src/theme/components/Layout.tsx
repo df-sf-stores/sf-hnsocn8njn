@@ -247,8 +247,6 @@ export const Layout = ({ children }: { children: ReactNode }) => {
               </span>
             </div>
           </div>
-          {/* The hero's phone photos and the OnePlus logo are licensed CC BY / CC BY-SA, which ask for this credit. */}
-          <p className={styles.credits}>{t('common.footer.credits')}</p>
         </div>
       </footer>
       {whatsapp ? (

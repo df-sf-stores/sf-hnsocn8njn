@@ -114,7 +114,6 @@ export const layout = {
   baseBar: clsx('border-t border-t-[rgb(255_255_255/8%)]'),
   baseInner: clsx('box-border w-[min(100%,1440px)] mx-auto px-4 py-[3px] flex flex-col items-center gap-1 text-center text-[12px] font-semibold leading-6 text-[rgb(248_250_252/70%)] sm:flex-row sm:justify-between sm:gap-4 sm:text-left sm:px-6 lg:px-8'),
   copyright: clsx('m-0'),
-  credits: clsx('m-0 box-border w-[min(100%,1440px)] mx-auto px-4 pb-3 text-center text-[11px] leading-[1.5] font-normal text-[rgb(248_250_252/55%)] sm:text-left'),
   baseTools: clsx('flex flex-wrap items-center justify-center gap-4'),
   cookies: clsx('block [--df-sealed-color:rgb(248_250_252/70%)] [&::part(button)]:h-6 [&::part(button)]:min-h-0 [&::part(button)]:py-0 [&::part(button)]:px-1 [&::part(button)]:border-0 [&::part(button)]:bg-transparent [&::part(button)]:text-[12px] [&::part(button)]:font-semibold [&::part(button)]:leading-6 [&::part(button)]:text-[rgb(248_250_252/70%)] [&::part(button)]:cursor-pointer [&::part(button)]:[transition:color_0.2s_ease] [&::part(button):hover]:text-[#ff6633]'),
   divider: clsx('block w-px h-6 bg-[rgb(248_250_252/35%)]'),
