@@ -1,47 +1,77 @@
 @theme {
-  --color-bg: #f4f6f9;
+  --google-fonts: 'Inter';
+
+  /* Neutrals: white page, cool greys. */
+  --color-bg: #fff;
   --color-surface: #fff;
-  --color-soft: #eceff4;
-  --color-tint: #e3e8f1;
-  --color-ink: #0b0d12;
-  --color-ink-soft: #2a303c;
-  --color-muted: #586072;
-  --color-line: #dce1e9;
-  --color-accent: #1f5cf0;
+  --color-soft: #f4f5f7;
+  --color-tint: #eceef2;
+  --color-ink: #0f1115;
+  --color-ink-soft: #2b303a;
+  --color-muted: #5b6270;
+  --color-line: #e3e6eb;
+
+  /* The one accent: electric blue (7:1 on white). */
+  --color-accent: #1d4ed8;
+  --color-accent-soft: #eaf0ff;
   --color-accent-ink: #fff;
-  --color-volt: #c6f432;
-  --color-volt-ink: #0b0d12;
-  --color-stage: #0b0d12;
-  --color-stage-raised: #151a24;
-  --color-stage-line: #262d3b;
-  --color-stage-ink: #f4f6f9;
-  --color-stage-muted: #a4adbe;
-  --color-danger: #9a3412;
-  --color-focus: #00519f;
-  --radius-card: 14px;
+
+  /* Savings: what a real compare-at price works out to, never invented. */
+  --color-deal: #0b7a3e;
+  --color-deal-soft: #e5f5ec;
+
+  /* Kept for the badges and dark bands that read best in high contrast. */
+  --color-volt: #1d4ed8;
+  --color-volt-ink: #fff;
+  --color-stage: #0f1115;
+  --color-stage-raised: #1a1d24;
+  --color-stage-line: #2c313b;
+  --color-stage-ink: #f5f6f8;
+  --color-stage-muted: #a9b0bd;
+
+  --color-danger: #b42318;
+  --color-focus: #1d4ed8;
+
+  --radius-card: 16px;
   --radius-button: 10px;
-  --font-heading: 'Space Grotesk', 'Avenir Next', 'Segoe UI Variable Display', 'Segoe UI', roboto, 'Helvetica Neue', sans-serif;
-  --heading-weight: 600;
-  --brand-weight: 700;
+
+  /* One family throughout. */
+  --font-heading: 'Inter', system-ui, -apple-system, 'Segoe UI', roboto, sans-serif;
+  --heading-weight: 700;
+  --brand-weight: 800;
   --heading-case: none;
-  --heading-spacing: -0.03em;
+  --heading-spacing: -0.025em;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', roboto, sans-serif;
   --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Roboto Mono', menlo, monospace;
-  --color-header-bg: #0b0d12;
-  --color-header-ink: #f4f6f9;
-  --color-header-hover: #1b2130;
-  --color-footer-bg: #07080c;
-  --color-footer-ink: #eceff4;
-  --color-footer-muted: #a4adbe;
-  --color-footer-line: #222836;
-  --picture: linear-gradient(145deg, #151a24, #2a3550);
-  --picture-alt: linear-gradient(145deg, #eef1f6, #dde3ee);
-  --glow: radial-gradient(60% 60% at 70% 40%, rgb(31 92 240 / 0.35), rgb(11 13 18 / 0) 70%);
-  --glow-volt: radial-gradient(50% 50% at 50% 55%, rgb(198 244 50 / 0.18), rgb(21 26 36 / 0) 70%);
-  --grid-lines: linear-gradient(rgb(11 13 18 / 0.05) 1px, transparent 1px), linear-gradient(90deg, rgb(11 13 18 / 0.05) 1px, transparent 1px);
-  --color-shade-20: rgb(11 13 18 / 0.2);
-  --color-shade-72: rgb(11 13 18 / 0.72);
-  --color-shade-92: rgb(11 13 18 / 0.92);
+
+  --color-header-bg: #fff;
+  --color-header-ink: #0f1115;
+  --color-header-hover: #f4f5f7;
+  --color-footer-bg: #0f1115;
+  --color-footer-ink: #eef0f3;
+  --color-footer-muted: #a9b0bd;
+  --color-footer-line: #262a33;
+
+  --picture: linear-gradient(145deg, #f4f5f7, #e9ecf1);
+  --picture-alt: #fff;
+  --glow: radial-gradient(60% 60% at 70% 40%, rgb(29 78 216 / 0.25), rgb(15 17 21 / 0) 70%);
+  --glow-volt: radial-gradient(50% 50% at 50% 55%, rgb(29 78 216 / 0.14), rgb(255 255 255 / 0) 70%);
+  --grid-lines: linear-gradient(rgb(15 17 21 / 0.04) 1px, transparent 1px), linear-gradient(90deg, rgb(15 17 21 / 0.04) 1px, transparent 1px);
+  --color-shade-20: rgb(15 17 21 / 0.2);
+  --color-shade-72: rgb(15 17 21 / 0.72);
+  --color-shade-92: rgb(15 17 21 / 0.92);
+
+  /* Soft, layered shadows for cards and the sticky header. */
+  --shadow-card: 0 1px 2px rgb(15 17 21 / 0.04), 0 4px 12px rgb(15 17 21 / 0.04);
+  --shadow-lift: 0 2px 4px rgb(15 17 21 / 0.04), 0 16px 32px rgb(15 17 21 / 0.1);
+  --shadow-header: 0 1px 0 rgb(15 17 21 / 0.06), 0 8px 24px rgb(15 17 21 / 0.06);
+
+  /* Price bands: soft tints, one per tile, cycling. */
+  --band-1: linear-gradient(135deg, #eaf0ff, #dbe5ff);
+  --band-2: linear-gradient(135deg, #e7f7f1, #d1f0e3);
+  --band-3: linear-gradient(135deg, #fff1e8, #ffe1cf);
+  --band-4: linear-gradient(135deg, #f3ecff, #e6dafe);
+
   --animate-shimmer: shimmer 1.6s linear infinite;
 }
 

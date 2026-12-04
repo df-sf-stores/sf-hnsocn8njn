@@ -1,80 +1,118 @@
 {
+  "meta": {
+    "title": "{store}: smartphones from the brands you trust",
+    "description": "Shop the latest smartphones at {store}. Compare prices and specs, filter by brand, RAM and storage, and check out securely.",
+    "descriptionBrands": "Shop smartphones from {brands} at {store}. Compare prices and specs, filter by RAM and storage, and check out securely."
+  },
   "hero": {
-    "eyebrow": "Latest additions",
-    "title": "Find the Smartphone",
-    "accent": "that fits your day.",
-    "lead": "Everything in the shop, all in one place.",
-    "shop": "Shop the newest",
+    "region": "Featured",
+    "slide": "Banner {n} of {count}",
+    "goTo": "Show banner {n}",
+    "previous": "Previous banner",
+    "next": "Next banner",
+    "pause": "Pause banners",
+    "play": "Play banners",
     "all": "Browse everything",
-    "spotlight": "In the spotlight",
-    "alt": "The corner of a dark mechanical keyboard with a red escape key"
+    "credit": "Phone photos via Wikimedia Commons: Ka Kit Pang (CC BY-SA 4.0); PantheraLeo1359531, X-SHLIED and Antoni Rajnoga (CC BY 4.0). Background removed and placed on a gradient.",
+    "one": {
+      "eyebrow": "New arrivals",
+      "title": "The newest 5G phones, all in one place.",
+      "lead": "Fresh launches from the brands you know, with secure checkout and tracking on every order.",
+      "action": "Shop the newest",
+      "alt": "An OPPO Find X8 Pro, a OnePlus 15 and a Samsung Galaxy S23 Ultra, backs facing out, on a dark blue background"
+    },
+    "two": {
+      "eyebrow": "Shop by brand",
+      "title": "Every brand you love. One store.",
+      "lead": "Pick your favourite brand and compare its phones side by side.",
+      "leadBrands": "{brands} and more, side by side, so you can compare before you buy.",
+      "action": "Browse all phones",
+      "secondary": "Sort A to Z",
+      "alt": "An iPhone 15, a Samsung Galaxy S23 Ultra, a OnePlus 15, a vivo X200 Pro mini and an OPPO Find X8 Pro side by side on a soft peach background"
+    },
+    "three": {
+      "eyebrow": "For every budget",
+      "title": "The right phone at the right price.",
+      "lead": "Sort by price, then filter by brand, RAM and storage to find the one that fits.",
+      "action": "Shop by price",
+      "alt": "An iPhone 15, a vivo X200 Pro mini and a OnePlus 15 on a deep teal background"
+    }
+  },
+  "card": {
+    "add": "Add to cart",
+    "addNamed": "Add {name} to cart",
+    "buy": "Buy now",
+    "buyNamed": "Buy {name} now",
+    "adding": "Adding…",
+    "added": "Added to cart",
+    "retry": "Try again",
+    "failed": "That didn't go through. Try again."
+  },
+  "brands": {
+    "eyebrow": "Top brands",
+    "title": "Shop by brand",
+    "all": "All phones",
+    "shop": "Shop {name} phones"
   },
   "categories": {
     "eyebrow": "Browse",
-    "title": "Shop by category",
-    "all": "All products"
-  },
-  "newest": {
-    "eyebrow": "Just landed",
-    "title": "Latest additions",
-    "all": "View all",
-    "empty": "New products will show here soon."
+    "title": "Shop by category"
   },
   "spotlight": {
     "eyebrow": "Spotlight",
-    "body": "One product from the range, up close. Open it for photos and every detail.",
-    "view": "View product",
-    "more": "See all by price"
+    "eyebrowSaving": "Biggest saving in the store",
+    "percent": "{percent}%",
+    "offWord": "off",
+    "specs": "Specifications",
+    "view": "View details"
   },
-  "promos": {
-    "sound": {
-      "eyebrow": "Browse",
-      "title": "See the whole range.",
-      "action": "Shop all",
-      "alt": "White wireless headphones on a white background"
-    },
-    "light": {
-      "eyebrow": "Just in",
-      "title": "Find something new.",
-      "action": "Shop new in",
-      "alt": "A smart bulb glowing pink and blue"
-    }
+  "newest": {
+    "eyebrow": "Just landed",
+    "title": "Latest arrivals",
+    "all": "View all new arrivals",
+    "previous": "Scroll back",
+    "next": "Scroll on"
+  },
+  "budget": {
+    "eyebrow": "Your budget",
+    "title": "Shop by price",
+    "label": "Phones",
+    "count": "{count, plural, one {# phone} other {# phones}}",
+    "shop": "Shop now"
   },
   "promises": {
-    "label": "Shopping with us",
+    "label": "Why shop at {store}",
     "secure": {
       "title": "Secure checkout",
-      "body": "Checkout over an encrypted connection"
+      "body": "Pay over an encrypted connection"
     },
-    "track": {
-      "title": "Track your order",
-      "body": "Follow it from your account"
+    "returns": {
+      "title": "Easy returns",
+      "body": "Read how returns work"
     },
-    "save": {
-      "title": "Save for later",
-      "body": "Keep a wishlist of what you like"
+    "delivery": {
+      "title": "Tracked delivery",
+      "body": "Follow your order from your account"
+    },
+    "genuine": {
+      "title": "Genuine products",
+      "body": "Original phones from trusted brands"
     },
     "help": {
-      "title": "Questions?",
-      "body": "Write to us on Contact"
+      "title": "Here to help",
+      "body": "Questions? Write to us"
     }
   },
-  "picks": {
-    "eyebrow": "Keep browsing",
-    "title": "More to explore",
-    "all": "Shop all"
+  "brandRow": {
+    "eyebrow": "Brand picks",
+    "title": "{name} phones",
+    "all": "All {name}"
   },
   "signup": {
     "eyebrow": "Your account",
     "title": "Track orders, keep a wishlist and check out faster.",
-    "body": "Create an account and pick up where you left off.",
-    "action": "Create an account"
-  },
-  "featured": {
-    "title": "Featured"
-  },
-  "range": {
-    "title": "Shop by category",
-    "shopAll": "Shop all {name}"
+    "body": "Create an account and pick up where you left off on any device.",
+    "action": "Create an account",
+    "signIn": "Sign in"
   }
 }

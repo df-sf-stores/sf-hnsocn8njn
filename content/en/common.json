@@ -5,7 +5,11 @@
     "submenu": "Submenu: {item}",
     "shop": "Shop",
     "about": "About",
-    "contact": "Contact"
+    "contact": "Contact",
+    "brands": "Brands",
+    "close": "Close menu",
+    "shopAll": "Shop all {name}",
+    "allPhones": "All phones"
   },
   "tools": {
     "search": "Search",
@@ -14,10 +18,11 @@
     "wishlistCount": "Wishlist, {count, plural, one {# item} other {# items}}",
     "cart": "Cart",
     "cartCount": "Cart, {count, plural, one {# item} other {# items}}",
-    "searchPrompt": "Search products…"
+    "searchPrompt": "Search products…",
+    "closeSearch": "Close search"
   },
   "footer": {
-    "note": "Questions about a product? Write to us.",
+    "note": "Your destination for the latest smartphones from the brands you trust.",
     "shop": "Shop",
     "all": "Shop all",
     "help": "Help",
@@ -30,6 +35,22 @@
     "faq": "FAQs",
     "orders": "My orders",
     "rights": "© 2026 {store}. All rights reserved.",
-    "whatsapp": "Chat with us on WhatsApp"
+    "whatsapp": "Chat with us on WhatsApp",
+    "track": "Track your order",
+    "contact": "Contact",
+    "write": "Write to us",
+    "payments": "Secure payments",
+    "payCards": "Cards",
+    "payUpi": "UPI",
+    "payBank": "Net banking"
+  },
+  "announce": {
+    "label": "Store news",
+    "one": "Smartphones from the brands you trust, all in one place",
+    "two": "Track every order from your account",
+    "three": "Changed your mind? See how returns work"
+  },
+  "brands": {
+    "extra": "Samsung, Apple, Mi"
   }
 }

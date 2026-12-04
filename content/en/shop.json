@@ -5,7 +5,9 @@
   "card": {
     "from": "From",
     "soldOut": "Sold out",
-    "noPicture": "No picture yet"
+    "noPicture": "No picture yet",
+    "off": "{percent}% off",
+    "ram": "{size} RAM"
   },
   "listing": {
     "showing": "{count, plural, one {Showing # product} other {Showing # products}}",
