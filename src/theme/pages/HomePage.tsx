@@ -247,7 +247,6 @@ export const HomePage = () => {
             goTo: slides.map((_, i) => t('home.hero.goTo', { n: i + 1 })),
           }}
         />
-        <p className={hero.credit}>{t('home.hero.credit')}</p>
       </div>
 
       {loading || catalogue.brands.length ? (

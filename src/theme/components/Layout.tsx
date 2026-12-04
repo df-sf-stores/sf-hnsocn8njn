@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, ConsentSettingsButton, Link, PoweredBy, PreviewBanner, SearchField, StoreLogo, useCart, useCollections, useMenu, useOffers, useStorefront, useWishlist, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, ConsentSettingsButton, Link, PoweredBy, PreviewBanner, SearchField, StoreLogo, ThemeImage, useCart, useCollections, useMenu, useOffers, useStorefront, useWishlist, type MenuItem } from '@dripfunnel/storefront-core/theme'
 import { useCatalogue } from './catalogue'
 import { Announcement, type Notice } from './interactive/Announcement'
 import { FooterColumn } from './interactive/FooterColumn'
@@ -231,13 +231,24 @@ export const Layout = ({ children }: { children: ReactNode }) => {
               </li>
             </ul>
           </div>
-          <div className={styles.base}>
+        </div>
+        <div className={styles.baseBar}>
+          <div className={styles.baseInner}>
             <p className={styles.copyright}>{t('common.footer.rights', { store: store.name })}</p>
             <div className={styles.baseTools}>
               <ConsentSettingsButton t={t} className={styles.cookies} />
-              <PoweredBy brand={poweredBy} t={t} className={styles.powered} />
+              <PoweredBy brand={poweredBy} t={t} className={styles.partner} />
+              <span className={styles.divider} aria-hidden="true" />
+              <span className={styles.poweredGroup}>
+                <span className={styles.powered}>{t('common.footer.poweredBy')}</span>
+                <Link href={t('common.footer.poweredUrl')} className={styles.brandLink}>
+                  <ThemeImage src="dripfunnel-white-logo.png" alt={t('common.footer.poweredAlt')} ratio={2077 / 369} className={styles.brandLogo} />
+                </Link>
+              </span>
             </div>
           </div>
+          {/* The hero's phone photos and the OnePlus logo are licensed CC BY / CC BY-SA, which ask for this credit. */}
+          <p className={styles.credits}>{t('common.footer.credits')}</p>
         </div>
       </footer>
       {whatsapp ? (

@@ -11,7 +11,6 @@ const dotBarBase = clsx('block h-1.5 rounded-full [transition:width_300ms_ease,b
 export const hero = {
   wrap: clsx('box-border w-full'),
   root: clsx('relative overflow-hidden bg-stage'),
-  credit: clsx('m-0 px-4 pt-1.5 text-right text-[11px] leading-[1.4] text-muted'),
   track: clsx('grid'),
   slide: clsx(slideBase, 'opacity-0 invisible'),
   slideOn: clsx(slideBase, 'opacity-100 visible'),
