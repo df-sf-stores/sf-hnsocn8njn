@@ -35,9 +35,6 @@
     "faq": "FAQs",
     "orders": "My orders",
     "rights": "© 2026 {store}. All rights reserved.",
-    "poweredBy": "Powered by",
-    "poweredUrl": "https://www.dripfunnel.com/in/",
-    "poweredAlt": "DripFunnel",
     "whatsapp": "Chat with us on WhatsApp",
     "track": "Track your order",
     "contact": "Contact",
@@ -45,7 +42,10 @@
     "payments": "Secure payments",
     "payCards": "Cards",
     "payUpi": "UPI",
-    "payBank": "Net banking"
+    "payBank": "Net banking",
+    "poweredBy": "Powered by",
+    "poweredUrl": "https://www.dripfunnel.com/in/",
+    "poweredLogo": "DripFunnel"
   },
   "announce": {
     "label": "Store news",

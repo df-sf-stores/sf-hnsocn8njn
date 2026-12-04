@@ -29,7 +29,7 @@ export const CheckoutLayout = ({ children }: { children: ReactNode }) => {
       <main className={layout.main}>{children}</main>
       <footer className={styles.footer}>
         <ConsentSettingsButton t={t} className={layout.cookies} />
-        <PoweredBy brand={poweredBy} t={t} className={layout.powered} />
+        <PoweredBy brand={poweredBy} t={t} className={layout.partner} />
       </footer>
       <ConsentBanner t={t} className={layout.consent} />
     </div>

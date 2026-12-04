@@ -242,7 +242,7 @@ export const Layout = ({ children }: { children: ReactNode }) => {
               <span className={styles.poweredGroup}>
                 <span className={styles.powered}>{t('common.footer.poweredBy')}</span>
                 <Link href={t('common.footer.poweredUrl')} className={styles.brandLink}>
-                  <ThemeImage src="dripfunnel-white-logo.png" alt={t('common.footer.poweredAlt')} ratio={2077 / 369} className={styles.brandLogo} />
+                  <ThemeImage src="dripfunnel-white-logo.png" alt={t('common.footer.poweredLogo')} ratio={2077 / 369} className={styles.brandLogo} />
                 </Link>
               </span>
             </div>

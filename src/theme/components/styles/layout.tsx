@@ -116,10 +116,14 @@ export const layout = {
   copyright: clsx('m-0'),
   baseTools: clsx('flex flex-wrap items-center justify-center gap-4'),
   cookies: clsx('block [--df-sealed-color:rgb(248_250_252/70%)] [&::part(button)]:h-6 [&::part(button)]:min-h-0 [&::part(button)]:py-0 [&::part(button)]:px-1 [&::part(button)]:border-0 [&::part(button)]:bg-transparent [&::part(button)]:text-[12px] [&::part(button)]:font-semibold [&::part(button)]:leading-6 [&::part(button)]:text-[rgb(248_250_252/70%)] [&::part(button)]:cursor-pointer [&::part(button)]:[transition:color_0.2s_ease] [&::part(button):hover]:text-[#ff6633]'),
+  // The vertical line before "Powered by": 1px x 24px; the 16px after it is baseTools' gap-4.
   divider: clsx('block w-px h-6 bg-[rgb(248_250_252/35%)]'),
+  // "Powered by" and the logo, 10px apart.
   poweredGroup: clsx('inline-flex items-center gap-2.5'),
   powered: clsx('m-0'),
-  brandLink: clsx('inline-flex items-center opacity-70 [transition:opacity_0.2s_ease] hover:opacity-100 focus-visible:opacity-100 focus-visible:[outline:2px_solid_var(--color-footer-ink)] focus-visible:outline-offset-[2px]'),
+  // The logo link: 70% opacity, full on hover and keyboard focus.
+  brandLink: clsx('inline-flex items-center rounded-[4px] opacity-70 [transition:opacity_0.2s_ease] hover:opacity-100 focus-visible:opacity-100 focus-visible:[outline:2px_solid_var(--color-footer-ink)] focus-visible:outline-offset-[2px]'),
+  // The logo's width; its height follows from the 2077 x 369 ratio (about 18.5px).
   brandLogo: clsx('block w-[104px] h-auto'),
   // Core's own "Powered by", shown only when the store names a partner brand.
   partner: clsx('block [--df-sealed-muted:rgb(248_250_252/70%)]'),
