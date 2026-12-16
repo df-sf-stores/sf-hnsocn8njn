@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Image, Link, Price, ThemeImage, useCollections, useHead, useProducts, useStorefront, type ProductCard as Card } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, Price, ThemeImage, useCollections, useHead, useProducts, useStorefront, type ProductCard as Card } from '@shopevy/storefront-core/theme'
 import { percentOff, specsOf, useCatalogue, type Brand, type PriceBand } from '../components/catalogue'
 import { BrandLogo, hasLogo } from '../components/BrandLogo'
 import { Carousel } from '../components/interactive/Carousel'

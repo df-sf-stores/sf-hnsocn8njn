@@ -1,4 +1,4 @@
-import { ThemeImage } from '@dripfunnel/storefront-core/theme'
+import { ThemeImage } from '@shopevy/storefront-core/theme'
 
 /** A brand's name as a key: lower case, letters and digits only ("OnePlus" → "oneplus", "iQOO" → "iqoo"). */
 const keyOf = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '')

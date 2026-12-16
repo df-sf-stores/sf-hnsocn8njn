@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { useReducedMotion } from '@dripfunnel/storefront-core/theme'
+import { useReducedMotion } from '@shopevy/storefront-core/theme'
 import { hero as styles } from '../styles/hero'
 
 export type Slide = { id: string; label: string; content: ReactNode }

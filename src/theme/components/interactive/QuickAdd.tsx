@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { navigate, useCart, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { navigate, useCart, useStorefront } from '@shopevy/storefront-core/theme'
 
 // Only what deciding needs: a product with one version on sale and nothing to ask is added straight from its card.
 const versionsQuery = 'query QuickAdd($slug: String!) { product(slug: $slug) { versions { id inStock available } questions { id } } }'

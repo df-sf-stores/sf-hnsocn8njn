@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Link, useLocation, useStorefront, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { Link, useLocation, useStorefront, type MenuItem } from '@shopevy/storefront-core/theme'
 import { layout as styles } from '../styles/layout'
 
 type Item = { id: string; label: string; href: string }

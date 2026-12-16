@@ -1,6 +1,6 @@
 'use client'
 
-import { useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { shop as styles } from '../styles/shop'
 
 const heart = 'M12 20.6l-1.3-1.2C6 15.1 3 12.4 3 9.1 3 6.4 5.1 4.3 7.8 4.3c1.5 0 3 .7 4.2 1.9 1.2-1.2 2.7-1.9 4.2-1.9 2.7 0 4.8 2.1 4.8 4.8 0 3.3-3 6-7.7 10.3L12 20.6z'

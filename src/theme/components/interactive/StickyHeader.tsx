@@ -1,7 +1,7 @@
 'use client'
 
 import type { ReactNode } from 'react'
-import { useScrollProgress } from '@dripfunnel/storefront-core/theme'
+import { useScrollProgress } from '@shopevy/storefront-core/theme'
 import { layout as styles } from '../styles/layout'
 
 /** The header stays at the top of the screen, lifting off the page with a soft shadow once the page scrolls. */

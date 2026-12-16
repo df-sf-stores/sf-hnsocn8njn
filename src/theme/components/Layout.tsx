@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, ConsentSettingsButton, Link, PoweredBy, PreviewBanner, SearchField, StoreLogo, ThemeImage, useCart, useCollections, useMenu, useOffers, useStorefront, useWishlist, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, ConsentSettingsButton, Link, PoweredBy, PreviewBanner, SearchField, StoreLogo, ThemeImage, useCart, useCollections, useMenu, useOffers, useStorefront, useWishlist, type MenuItem } from '@shopevy/storefront-core/theme'
 import { useCatalogue } from './catalogue'
 import { Announcement, type Notice } from './interactive/Announcement'
 import { FooterColumn } from './interactive/FooterColumn'

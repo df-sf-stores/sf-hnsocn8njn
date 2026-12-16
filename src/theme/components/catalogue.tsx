@@ -1,4 +1,4 @@
-import { useListing, useStorefront, type Facet, type MenuItem, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { useListing, useStorefront, type Facet, type MenuItem, type ProductCard } from '@shopevy/storefront-core/theme'
 
 /**
  * Everything the home page and the header know about the range comes from the store's own catalogue: the listing of every

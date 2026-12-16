@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Link, useReducedMotion } from '@dripfunnel/storefront-core/theme'
+import { Link, useReducedMotion } from '@shopevy/storefront-core/theme'
 import { layout as styles } from '../styles/layout'
 
 export type Notice = { id: string; text: string; href: string | null }
